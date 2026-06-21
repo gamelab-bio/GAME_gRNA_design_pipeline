@@ -1,0 +1,31 @@
+# ── Large reference data (never commit; each user builds/downloads locally) ──
+bowtie_index_*/
+bwa_index_*/
+*.fa
+*.fa.gz
+*.fasta
+*.ebwt
+*.bt2
+
+# ── Generated conda env spec (machine-specific DeepHF path) ──
+crispr-combined-env.yml
+
+# ── Pipeline outputs ──
+results/
+*.pdf
+*.png
+
+# ── R session cruft ──
+.Rproj.user/
+.Rhistory
+.RData
+.RDataTmp
+.Ruserdata
+*.Rproj
+
+# ── OS cruft ──
+.DS_Store
+Thumbs.db
+
+# ── Claude Code local settings ──
+.claude/
